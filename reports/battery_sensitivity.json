@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T17:22:09+00:00",
+  "generated_utc": "2026-12-21T08:53:27+00:00",
   "forecast": "pred_point_pre_auction",
   "power_mw": 1.0,
   "cycles_per_day": 1.0,
@@ -21,108 +21,108 @@
       "duration_h": 2,
       "capacity_mwh": 2.0,
       "revenue_eur": {
-        "perfect": 88309.64,
-        "model": 79387.61,
-        "naive": 78011.13
+        "perfect": 88429.71,
+        "model": 80373.22,
+        "naive": 78093.22
       },
       "revenue_eur_per_mw_year": {
-        "perfect": 89785.57,
-        "model": 80714.42,
-        "naive": 79314.94
+        "perfect": 89907.64,
+        "model": 81716.5,
+        "naive": 79398.4
       },
-      "capture_rate_model": 0.899,
-      "capture_rate_naive": 0.8834,
-      "model_edge_over_naive_eur_per_mw_year": 1399.48
+      "capture_rate_model": 0.9089,
+      "capture_rate_naive": 0.8831,
+      "model_edge_over_naive_eur_per_mw_year": 2318.1
     },
     {
       "round_trip_efficiency": 0.85,
       "duration_h": 4,
       "capacity_mwh": 4.0,
       "revenue_eur": {
-        "perfect": 152312.07,
-        "model": 138426.5,
-        "naive": 134992.23
+        "perfect": 152546.29,
+        "model": 139634.58,
+        "naive": 135147.14
       },
       "revenue_eur_per_mw_year": {
-        "perfect": 154857.67,
-        "model": 140740.04,
-        "naive": 137248.37
+        "perfect": 155095.81,
+        "model": 141968.3,
+        "naive": 137405.87
       },
-      "capture_rate_model": 0.9088,
-      "capture_rate_naive": 0.8863,
-      "model_edge_over_naive_eur_per_mw_year": 3491.67
+      "capture_rate_model": 0.9154,
+      "capture_rate_naive": 0.8859,
+      "model_edge_over_naive_eur_per_mw_year": 4562.43
     },
     {
       "round_trip_efficiency": 0.9,
       "duration_h": 2,
       "capacity_mwh": 2.0,
       "revenue_eur": {
-        "perfect": 93547.53,
-        "model": 84532.72,
-        "naive": 83067.15
+        "perfect": 93686.28,
+        "model": 85491.05,
+        "naive": 83169.9
       },
       "revenue_eur_per_mw_year": {
-        "perfect": 95111.0,
-        "model": 85945.52,
-        "naive": 84455.46
+        "perfect": 95252.07,
+        "model": 86919.87,
+        "naive": 84559.93
       },
-      "capture_rate_model": 0.9036,
-      "capture_rate_naive": 0.888,
-      "model_edge_over_naive_eur_per_mw_year": 1490.06
+      "capture_rate_model": 0.9125,
+      "capture_rate_naive": 0.8877,
+      "model_edge_over_naive_eur_per_mw_year": 2359.94
     },
     {
       "round_trip_efficiency": 0.9,
       "duration_h": 4,
       "capacity_mwh": 4.0,
       "revenue_eur": {
-        "perfect": 162924.99,
-        "model": 148828.12,
-        "naive": 145505.34
+        "perfect": 163200.26,
+        "model": 150125.72,
+        "naive": 145697.97
       },
       "revenue_eur_per_mw_year": {
-        "perfect": 165647.97,
-        "model": 151315.49,
-        "naive": 147937.18
+        "perfect": 165927.84,
+        "model": 152634.79,
+        "naive": 148133.04
       },
-      "capture_rate_model": 0.9135,
-      "capture_rate_naive": 0.8931,
-      "model_edge_over_naive_eur_per_mw_year": 3378.31
+      "capture_rate_model": 0.9199,
+      "capture_rate_naive": 0.8928,
+      "model_edge_over_naive_eur_per_mw_year": 4501.75
     },
     {
       "round_trip_efficiency": 0.95,
       "duration_h": 2,
       "capacity_mwh": 2.0,
       "revenue_eur": {
-        "perfect": 98569.12,
-        "model": 89477.62,
-        "naive": 88010.56
+        "perfect": 98725.65,
+        "model": 90450.29,
+        "naive": 88132.9
       },
       "revenue_eur_per_mw_year": {
-        "perfect": 100216.52,
-        "model": 90973.07,
-        "naive": 89481.49
+        "perfect": 100375.66,
+        "model": 91961.99,
+        "naive": 89605.87
       },
-      "capture_rate_model": 0.9078,
-      "capture_rate_naive": 0.8929,
-      "model_edge_over_naive_eur_per_mw_year": 1491.58
+      "capture_rate_model": 0.9162,
+      "capture_rate_naive": 0.8927,
+      "model_edge_over_naive_eur_per_mw_year": 2356.12
     },
     {
       "round_trip_efficiency": 0.95,
       "duration_h": 4,
       "capacity_mwh": 4.0,
       "revenue_eur": {
-        "perfect": 173071.24,
-        "model": 158750.09,
-        "naive": 155505.21
+        "perfect": 173385.48,
+        "model": 160144.96,
+        "naive": 155733.71
       },
       "revenue_eur_per_mw_year": {
-        "perfect": 175963.79,
-        "model": 161403.29,
-        "naive": 158104.18
+        "perfect": 176283.29,
+        "model": 162821.48,
+        "naive": 158336.5
       },
-      "capture_rate_model": 0.9173,
-      "capture_rate_naive": 0.8985,
-      "model_edge_over_naive_eur_per_mw_year": 3299.11
+      "capture_rate_model": 0.9236,
+      "capture_rate_naive": 0.8982,
+      "model_edge_over_naive_eur_per_mw_year": 4484.98
     }
   ]
 }
