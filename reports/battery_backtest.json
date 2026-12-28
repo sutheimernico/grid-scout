@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T08:53:26+00:00",
+  "generated_utc": "2026-12-28T09:48:28+00:00",
   "battery": {
     "power_mw": 1.0,
     "capacity_mwh": 2.0,
@@ -8,25 +8,25 @@
   "forecast": "pred_point_pre_auction",
   "n_days": 359,
   "revenue_eur": {
-    "perfect": 89499.51,
-    "model": 81366.84,
-    "naive": 79142.77
+    "perfect": 89803.35,
+    "model": 81355.38,
+    "naive": 79203.77
   },
   "revenue_eur_per_mw_year": {
-    "perfect": 90995.32,
-    "model": 82726.73,
-    "naive": 80465.49
+    "perfect": 91304.24,
+    "model": 82715.08,
+    "naive": 80527.51
   },
-  "capture_rate_model": 0.9091,
-  "capture_rate_naive": 0.8843,
-  "model_edge_over_naive_eur": 2224.07,
-  "model_edge_over_naive_eur_per_mw_year": 2261.24,
+  "capture_rate_model": 0.9059,
+  "capture_rate_naive": 0.882,
+  "model_edge_over_naive_eur": 2151.61,
+  "model_edge_over_naive_eur_per_mw_year": 2187.57,
   "skipped_days": 6,
   "full_model": {
     "forecast": "pred_point",
-    "revenue_eur_model": 83962.12,
-    "capture_rate_model": 0.9358,
-    "model_edge_over_naive_eur": 4628.33,
-    "model_edge_over_naive_eur_per_mw_year": 4679.62
+    "revenue_eur_model": 84487.93,
+    "capture_rate_model": 0.9385,
+    "model_edge_over_naive_eur": 5093.14,
+    "model_edge_over_naive_eur_per_mw_year": 5149.57
   }
 }
